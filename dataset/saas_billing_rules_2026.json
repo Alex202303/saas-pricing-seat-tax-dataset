@@ -1,0 +1,463 @@
+{
+  "dataset_name": "B2B Work-Management & Workflow Automation Billing Rules Dataset",
+  "version": "2026.12",
+  "license": "MIT",
+  "maintainer": "Jovicode Research Lab (https://jovicode.com)",
+  "interactive_calculators": {
+    "automation_cost_calculator": "https://jovicode.com/tools/automation-cost-calculator/",
+    "pm_seat_cost_calculator": "https://jovicode.com/tools/pm-software-cost-calculator/",
+    "gantt_chart_maker": "https://jovicode.com/tools/gantt-chart-maker/",
+    "raci_matrix_validator": "https://jovicode.com/tools/raci-chart-generator/",
+    "cron_expression_simulator": "https://jovicode.com/tools/cron-expression-generator/"
+  },
+  "vendors": {
+    "clickup": {
+      "name": "ClickUp",
+      "category": "pm",
+      "official_pricing_url": "https://clickup.com/pricing",
+      "billing_model": "Exact per-user per-month (no 5-seat bucket minimums)",
+      "free_plan": "Free Forever: unlimited tasks & members, 60MB storage, collaborative docs, Kanban, limited Gantt/timeline uses",
+      "tiers": [
+        {
+          "name": "Unlimited",
+          "annual_usd": 7,
+          "monthly_usd": 10,
+          "unit": "per user/mo",
+          "highlights": "Unlimited storage, Gantt charts, native time tracking, guest permissions, integrations"
+        },
+        {
+          "name": "Business",
+          "annual_usd": 12,
+          "monthly_usd": 19,
+          "unit": "per user/mo",
+          "highlights": "Google SSO, workload management, custom exporting, advanced time tracking & timesheets"
+        },
+        {
+          "name": "Enterprise",
+          "annual_usd": null,
+          "monthly_usd": null,
+          "unit": "custom",
+          "highlights": "HIPAA, white labeling, custom roles, enterprise API"
+        }
+      ],
+      "gotchas": [
+        "UI density and feature sprawl create a 2-3 week onboarding curve for non-technical teams",
+        "ClickUp Brain (AI add-on) is billed separately per workspace member (~$7/user/mo)"
+      ]
+    },
+    "monday": {
+      "name": "monday.com",
+      "category": "pm",
+      "official_pricing_url": "https://monday.com/pricing",
+      "billing_model": "3-seat minimum; fixed seat buckets (3, 5, 10, 15, 20, 25, 30, 40, 50+)",
+      "free_plan": "Free up to 2 seats max (3 boards, basic tasks; no Timeline/Gantt)",
+      "tiers": [
+        {
+          "name": "Basic",
+          "annual_usd": 9,
+          "monthly_usd": 12,
+          "unit": "per seat/mo (min 3)",
+          "highlights": "Unlimited items, 5GB storage, 1-board dashboards; NO Gantt/Timeline or automations"
+        },
+        {
+          "name": "Standard",
+          "annual_usd": 12,
+          "monthly_usd": 14,
+          "unit": "per seat/mo (min 3)",
+          "highlights": "Timeline & Gantt views, guest access, 250 automations/mo, 250 integrations/mo, 5-board dashboards"
+        },
+        {
+          "name": "Pro",
+          "annual_usd": 19,
+          "monthly_usd": 24,
+          "unit": "per seat/mo (min 3)",
+          "highlights": "Native time tracking, formula column, private boards, 25,000 automations/mo, chart views"
+        }
+      ],
+      "gotchas": [
+        "Seat-bucket tax: a 6-person team is forced to buy 10 seats; an 11-person team pays for 15 seats",
+        "Basic plan lacks Timeline/Gantt and automations, making Standard ($12/seat annual) the real starting tier",
+        "250 automation actions/month on Standard runs out quickly on active pipelines"
+      ]
+    },
+    "asana": {
+      "name": "Asana",
+      "category": "pm",
+      "official_pricing_url": "https://asana.com/pricing",
+      "billing_model": "2-seat minimum; exact 2-5 seats, then 5-seat buckets (10, 15, 20, 25, 30) and 10-seat buckets",
+      "free_plan": "Personal Free: up to 10 teammates, list/board/calendar views; NO Timeline/Gantt or custom fields",
+      "tiers": [
+        {
+          "name": "Starter",
+          "annual_usd": 10.99,
+          "monthly_usd": 13.49,
+          "unit": "per user/mo",
+          "highlights": "Timeline & Gantt view, Workflow Builder (250 rules/mo), custom fields, forms"
+        },
+        {
+          "name": "Advanced",
+          "annual_usd": 24.99,
+          "monthly_usd": 30.49,
+          "unit": "per user/mo",
+          "highlights": "Portfolios, Workload capacity, native time tracking, Goals, 25,000 automations/mo"
+        }
+      ],
+      "gotchas": [
+        "Steep 2.27x price jump from Starter ($10.99) to Advanced ($24.99) if you need Portfolios, Workload, or native time tracking",
+        "Tasks can only have one Assignee by design (enforces single accountability, frustrates shared-task teams)",
+        "Seat-bucket increments above 5 users force 6-person teams onto a 10-seat invoice"
+      ]
+    },
+    "wrike": {
+      "name": "Wrike",
+      "category": "pm",
+      "official_pricing_url": "https://www.wrike.com/price/",
+      "billing_model": "Per user/month (Team plan 2-15 users; Business 5-200 users)",
+      "free_plan": "Free basic board & table task lists with limited active tasks",
+      "tiers": [
+        {
+          "name": "Team",
+          "annual_usd": 10,
+          "monthly_usd": 10,
+          "unit": "per user/mo (2-15 users)",
+          "highlights": "Interactive Gantt charts, custom fields, 50 automations/user/mo, 20 free external collaborators"
+        },
+        {
+          "name": "Business",
+          "annual_usd": 25,
+          "monthly_usd": 25,
+          "unit": "per user/mo (5-200 users)",
+          "highlights": "Visual proofing & approvals, resource & workload management, native time tracking, folders/blueprints"
+        }
+      ],
+      "gotchas": [
+        "Business tier ($25/user) has a 5-user minimum ($125/mo floor)",
+        "Advanced two-way Jira/Salesforce sync and BI connectors are paid add-ons"
+      ]
+    },
+    "teamwork": {
+      "name": "Teamwork.com",
+      "category": "pm",
+      "official_pricing_url": "https://www.teamwork.com/pricing/",
+      "billing_model": "Per user/month (free client users)",
+      "free_plan": "Free up to 5 users & 2 active client projects",
+      "tiers": [
+        {
+          "name": "Deliver",
+          "annual_usd": 10.99,
+          "monthly_usd": 13.99,
+          "unit": "per user/mo (min 3)",
+          "highlights": "Native time tracking, client invoicing & billable rates, Gantt charts, free client seats"
+        },
+        {
+          "name": "Grow",
+          "annual_usd": 19.99,
+          "monthly_usd": 25.99,
+          "unit": "per user/mo (min 5)",
+          "highlights": "Project profitability budgets, workload resource scheduling, retainer management"
+        }
+      ],
+      "gotchas": [
+        "Overbuilt for internal product startups that never bill external client hours"
+      ]
+    },
+    "smartsheet": {
+      "name": "Smartsheet",
+      "category": "pm",
+      "official_pricing_url": "https://www.smartsheet.com/pricing",
+      "billing_model": "Per member/month (free viewers)",
+      "free_plan": "30-day trial (legacy free tier phased out in favor of trial)",
+      "tiers": [
+        {
+          "name": "Pro",
+          "annual_usd": 9,
+          "monthly_usd": 12,
+          "unit": "per member/mo (1-10 members)",
+          "highlights": "Gantt, Grid, Card, Calendar views, unlimited free viewers, 250 automations/mo"
+        },
+        {
+          "name": "Business",
+          "annual_usd": 19,
+          "monthly_usd": 24,
+          "unit": "per member/mo (min 3)",
+          "highlights": "Unlimited automations, timeline baselines, workload tracking, team activity log"
+        }
+      ],
+      "gotchas": [
+        "Pro tier caps out at 10 licensed members—adding an 11th forces a jump to Business ($19/member)"
+      ]
+    },
+    "notion": {
+      "name": "Notion",
+      "category": "pm",
+      "official_pricing_url": "https://www.notion.com/pricing",
+      "billing_model": "Exact per-member per-month (free guest collaborators up to tier cap)",
+      "free_plan": "Free for individuals (10 guests, 7-day page history, unlimited blocks for 1 member)",
+      "tiers": [
+        {
+          "name": "Plus",
+          "annual_usd": 10,
+          "monthly_usd": 12,
+          "unit": "per seat/mo",
+          "highlights": "Unlimited blocks & file uploads for teams, 100 guests, custom automations, charts"
+        },
+        {
+          "name": "Business",
+          "annual_usd": 15,
+          "monthly_usd": 18,
+          "unit": "per seat/mo",
+          "highlights": "SAML SSO, private teamspaces, 250 guests, granular DB permissions"
+        }
+      ],
+      "gotchas": [
+        "No native Gantt critical-path auto-shifting or native stopwatch time tracker",
+        "Notion AI is a separate per-member add-on (~$8-$10/user/mo) on standard workspaces"
+      ]
+    },
+    "trello": {
+      "name": "Trello",
+      "category": "pm",
+      "official_pricing_url": "https://trello.com/pricing",
+      "billing_model": "Exact per-user per-month",
+      "free_plan": "Free up to 10 collaborators per workspace and 10 open boards",
+      "tiers": [
+        {
+          "name": "Standard",
+          "annual_usd": 5,
+          "monthly_usd": 6,
+          "unit": "per user/mo",
+          "highlights": "Unlimited boards, advanced checklists, custom fields, 1,000 Workspace command runs/mo"
+        },
+        {
+          "name": "Premium",
+          "annual_usd": 10,
+          "monthly_usd": 12.5,
+          "unit": "per user/mo",
+          "highlights": "Timeline, Table, Calendar & Dashboard views; unlimited Butler command runs"
+        }
+      ],
+      "gotchas": [
+        "Weak cross-project dependency management and reporting once a company passes 15-20 people"
+      ]
+    },
+    "linear": {
+      "name": "Linear",
+      "category": "pm",
+      "official_pricing_url": "https://linear.app/pricing",
+      "billing_model": "Exact per-user per-month",
+      "free_plan": "Free for unlimited members up to 250 active issues & 2 teams",
+      "tiers": [
+        {
+          "name": "Basic",
+          "annual_usd": 8,
+          "monthly_usd": 10,
+          "unit": "per user/mo",
+          "highlights": "5 teams, unlimited issues, GitHub/GitLab PR automation, Cycles & Triage"
+        },
+        {
+          "name": "Business",
+          "annual_usd": 14,
+          "monthly_usd": 16,
+          "unit": "per user/mo",
+          "highlights": "Unlimited teams, private teams, Linear Asks, SLAs, Roadmaps & Initiatives"
+        }
+      ],
+      "gotchas": [
+        "Built strictly for software product/engineering teams; poor fit for marketing agencies or construction"
+      ]
+    },
+    "basecamp": {
+      "name": "Basecamp",
+      "category": "pm",
+      "official_pricing_url": "https://basecamp.com/pricing",
+      "billing_model": "Choice of per-user ($15/user) OR flat-rate unlimited users ($299/mo annual)",
+      "free_plan": "30-day free trial (no permanent multi-project free tier)",
+      "tiers": [
+        {
+          "name": "Basecamp Per-User",
+          "annual_usd": 15,
+          "monthly_usd": 15,
+          "unit": "per user/mo",
+          "highlights": "Message boards, to-dos, Campfire chat, Hill Charts, 500GB storage; guests free"
+        },
+        {
+          "name": "Basecamp Pro Unlimited",
+          "annual_usd": 299,
+          "monthly_usd": 349,
+          "unit": "flat/mo unlimited users",
+          "highlights": "Unlimited employees & contractors, 5TB storage, Timesheet add-on included, 1:1 onboarding"
+        }
+      ],
+      "gotchas": [
+        "Opinionated rejection of Gantt charts, story points, and custom field databases—uses Hill Charts instead",
+        "Economically unbeatable above ~25 seats ($299 flat vs $300-$625/mo on Asana/monday)"
+      ]
+    },
+    "make": {
+      "name": "Make",
+      "category": "automation",
+      "official_pricing_url": "https://www.make.com/en/pricing",
+      "billing_model": "Per Operation / Credit per month (initial trigger poll + each module/router step = 1 operation)",
+      "free_plan": "Free: 1,000 ops/mo, max 2 active scenarios, 15-min minimum interval",
+      "tiers": [
+        {
+          "name": "Core (10,000 ops)",
+          "annual_usd": 9,
+          "monthly_usd": 10.59,
+          "unit": "/mo (10k ops)",
+          "highlights": "Unlimited active scenarios, 1-min interval, HTTP/Webhooks; 40k ops = $29/mo annual"
+        },
+        {
+          "name": "Pro (10,000 ops)",
+          "annual_usd": 16,
+          "monthly_usd": 18.82,
+          "unit": "/mo (10k ops)",
+          "highlights": "Full-text execution log search, custom variables, priority execution"
+        },
+        {
+          "name": "Teams (10,000 ops)",
+          "annual_usd": 29,
+          "monthly_usd": 34.12,
+          "unit": "/mo (10k ops)",
+          "highlights": "Multiple team roles and shared scenario templates"
+        }
+      ],
+      "gotchas": [
+        "Empty scheduled polling checks still consume 1 operation per check unless triggered by instant webhooks",
+        "Iterator loops processing 50 line items count 50 operations per downstream module"
+      ]
+    },
+    "n8n": {
+      "name": "n8n",
+      "category": "automation",
+      "official_pricing_url": "https://n8n.io/pricing/",
+      "billing_model": "Per full Workflow Execution (1 run of a 25-step workflow with 200-item loops = 1 execution!)",
+      "free_plan": "Self-Hosted Community Edition: $0 forever under Sustainable Use License (bring your own ~$6/mo Docker VPS)",
+      "tiers": [
+        {
+          "name": "Cloud Starter",
+          "annual_usd": 20,
+          "monthly_usd": 24,
+          "unit": "/mo (~2,500 executions)",
+          "highlights": "5 active workflows (or unlimited on newer starter updates), full AI/LangChain nodes, JS/Python code nodes"
+        },
+        {
+          "name": "Cloud Pro",
+          "annual_usd": 50,
+          "monthly_usd": 60,
+          "unit": "/mo (10,000 executions)",
+          "highlights": "Shared projects, execution history search, workflow insights; 25k runs ~$100/mo"
+        }
+      ],
+      "gotchas": [
+        "Smaller native long-tail SaaS connector library (~400-500 native nodes vs Zapier's 7,000+), so niche apps require HTTP Request JSON setup",
+        "Self-hosting requires basic Linux, Docker, SSL, and database backup competence"
+      ]
+    },
+    "zapier": {
+      "name": "Zapier",
+      "category": "automation",
+      "official_pricing_url": "https://zapier.com/pricing",
+      "billing_model": "Per action Task/month (triggers, filters, and Paths logic don't consume tasks, every action step does)",
+      "free_plan": "Free: 100 tasks/mo, strictly limited to 2-step Zaps (1 trigger + 1 action), 15-min polling",
+      "tiers": [
+        {
+          "name": "Professional (750 tasks)",
+          "annual_usd": 19.99,
+          "monthly_usd": 29.99,
+          "unit": "/mo (750 tasks)",
+          "highlights": "Multi-step Zaps, Paths branching, Webhooks, 2-min polling; scales to $49/mo (2k), $129/mo (10k), $289/mo (50k)"
+        },
+        {
+          "name": "Team (2,000 tasks)",
+          "annual_usd": 69,
+          "monthly_usd": 103.5,
+          "unit": "/mo (2,000 tasks)",
+          "highlights": "25 users, shared app connections, 1-min polling; scales to $169/mo (10k), $399/mo (50k)"
+        }
+      ],
+      "gotchas": [
+        "Multi-step task multiplier: a 10-step Zap running 2,000 times burns 20,000 tasks ($189/mo annual)",
+        "Pay-per-task overages charge 1.25x your base per-task rate if you spike mid-month"
+      ]
+    },
+    "pabbly": {
+      "name": "Pabbly Connect",
+      "category": "automation",
+      "official_pricing_url": "https://www.pabbly.com/connect/#pricing",
+      "billing_model": "Per action Task/month (triggers and internal filter/router/formatter steps are free)",
+      "free_plan": "Free: 100 tasks/mo",
+      "tiers": [
+        {
+          "name": "Standard",
+          "annual_usd": 16,
+          "monthly_usd": 19,
+          "unit": "/mo (12,000 tasks)",
+          "highlights": "Unlimited workflows, instant webhooks, free internal steps"
+        },
+        {
+          "name": "Pro",
+          "annual_usd": 33,
+          "monthly_usd": 39,
+          "unit": "/mo (24,000 tasks)",
+          "highlights": "24,000 action tasks/mo"
+        }
+      ],
+      "gotchas": [
+        "UI and error debugging feel dated compared to Make and n8n; weaker loop/array manipulation"
+      ]
+    },
+    "pipedrive": {
+      "name": "Pipedrive",
+      "category": "crm",
+      "official_pricing_url": "https://www.pipedrive.com/en/pricing",
+      "billing_model": "Exact per-seat per-month",
+      "free_plan": "14-day free trial (no free forever tier)",
+      "tiers": [
+        {
+          "name": "Essential / Lite",
+          "annual_usd": 14,
+          "monthly_usd": 24,
+          "unit": "per seat/mo",
+          "highlights": "Lead, deal & pipeline management, 3,000 open deals"
+        },
+        {
+          "name": "Advanced / Growth",
+          "annual_usd": 34,
+          "monthly_usd": 49,
+          "unit": "per seat/mo",
+          "highlights": "Full two-way email sync, workflow automations, group emailing"
+        }
+      ],
+      "gotchas": [
+        "LeadBooster, Web Visitors, and Campaigns are separate paid add-ons"
+      ]
+    },
+    "hubspot": {
+      "name": "HubSpot",
+      "category": "crm",
+      "official_pricing_url": "https://www.hubspot.com/pricing",
+      "billing_model": "Per-seat per-month (Core Seats vs free View-Only seats)",
+      "free_plan": "Free Tools: up to 2 users, basic contact & deal pipeline with HubSpot branding",
+      "tiers": [
+        {
+          "name": "Starter Customer Platform",
+          "annual_usd": 15,
+          "monthly_usd": 20,
+          "unit": "per seat/mo",
+          "highlights": "Removes branding, basic email & deal automation, $0 onboarding"
+        },
+        {
+          "name": "Sales Hub Professional",
+          "annual_usd": 90,
+          "monthly_usd": 100,
+          "unit": "per seat/mo (+ $1,500 mandatory onboarding)",
+          "highlights": "Automated multi-step sequences, custom reporting, forecasting, playbooks"
+        }
+      ],
+      "gotchas": [
+        "Massive cliff from Starter ($15/seat, $0 onboarding) to Sales Hub Professional ($90-$100/seat + mandatory $1,500 one-time onboarding fee)"
+      ]
+    }
+  }
+}

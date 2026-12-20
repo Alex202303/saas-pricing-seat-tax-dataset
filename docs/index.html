@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>B2B SaaS Seat-Bucket &amp; Automation Billing Dataset (2026) — Open Reference</title>
+  <meta name="description" content="Open-source JSON reference and CLI calculator documenting hidden 5-seat billing buckets and task/operation multipliers across 16 work-management and workflow automation tools." />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 0 auto; padding: 40px 20px; color: #0f172a; background: #f8fafc; line-height: 1.65; }
+    header { background: #0f172a; color: #fff; padding: 28px 32px; border-radius: 16px; margin-bottom: 28px; }
+    header h1 { margin: 0 0 8px 0; font-size: 26px; }
+    header p { margin: 0; color: #cbd5e1; font-size: 15px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 24px 28px; margin-bottom: 22px; }
+    h2 { margin-top: 0; font-size: 19px; color: #0f172a; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 12px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e2e8f0; }
+    th { background: #f1f5f9; font-weight: 700; }
+    a { color: #2563eb; font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 5px; font-size: 13px; }
+    .tools-list li { margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>B2B SaaS Seat-Bucket &amp; Automation Billing Rules Dataset (2026)</h1>
+    <p>Open-source MIT dataset &amp; Python CLI estimator maintained by <a href="https://jovicode.com/" style="color:#38bdf8;">Jovicode Work &amp; Automation Lab</a>.</p>
+  </header>
+
+  <section class="card">
+    <h2>11-Person Team &amp; 2,500-Run Workflow Reference Benchmark</h2>
+    <p>Headline per-seat pricing often conceals fixed 5-seat billing buckets (<code>3, 5, 10, 15, 20...</code>) and per-step action task multipliers:</p>
+    <table>
+      <thead>
+        <tr><th>Scenario</th><th>Platform</th><th>Actual Billed Units</th><th>True Monthly Cost (Annual Plan)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>11-Person PM Team</td><td>ClickUp Unlimited</td><td>11 exact seats</td><td>$77.00 / mo</td></tr>
+        <tr><td>11-Person PM Team</td><td>monday.com Standard</td><td>15-seat bucket (+36% seat tax)</td><td>$180.00 / mo</td></tr>
+        <tr><td>11-Person PM Team</td><td>Asana Starter</td><td>15-seat increment (+36% seat tax)</td><td>$164.85 / mo</td></tr>
+        <tr><td>2,500 runs &times; 8 steps</td><td>Zapier Professional</td><td>20,000 action tasks</td><td>$189.00 / mo</td></tr>
+        <tr><td>2,500 runs &times; 8 steps</td><td>Make Core / Pro</td><td>22,500 operations</td><td>$29.00 / mo</td></tr>
+        <tr><td>2,500 runs &times; 8 steps</td><td>n8n Cloud Starter</td><td>2,500 full executions</td><td>$20.00 / mo</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Interactive Browser Calculators &amp; Templates</h2>
+    <ul class="tools-list">
+      <li><a href="https://jovicode.com/tools/automation-cost-calculator/">Automation Cost Calculator (Zapier vs Make vs n8n)</a> — Interactive slider modeling monthly runs, steps, and self-hosted VPS crossover points.</li>
+      <li><a href="https://jovicode.com/tools/pm-software-cost-calculator/">PM Software Seat &amp; Bucket Cost Calculator</a> — Compare ClickUp, monday.com, Asana, Wrike, Notion, and Basecamp for any headcount.</li>
+      <li><a href="https://jovicode.com/tools/gantt-chart-maker/">Free Online Gantt Chart Maker</a> — Export retina PNG, vector SVG, or CSV roadmaps with zero signup.</li>
+      <li><a href="https://jovicode.com/tools/raci-chart-generator/">RACI Matrix Generator &amp; Governance Validator</a> — Live audit for split accountability and missing deliverable owners.</li>
+      <li><a href="https://jovicode.com/tools/cron-expression-generator/">Cron Expression Generator &amp; Timezone Simulator</a> — Preview upcoming execution timestamps across UTC and US timezones.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Deep-Dive Software Pricing Audits</h2>
+    <ul class="tools-list">
+      <li><a href="https://jovicode.com/compare/asana-vs-monday/">Asana vs monday.com Pricing &amp; Seat-Bucket Breakdown</a></li>
+      <li><a href="https://jovicode.com/pricing/zapier-pricing/">Zapier Pricing Audit &amp; Multi-Step Task Traps</a></li>
+      <li><a href="https://jovicode.com/guides/self-host-n8n/">How to Self-Host n8n vs n8n Cloud Cost Analysis</a></li>
+      <li><a href="https://jovicode.com/reviews/clickup-review/">ClickUp Review: Pricing Value vs UI Sprawl</a></li>
+      <li><a href="https://jovicode.com/how-we-evaluate/">Jovicode Evaluation &amp; Price Verification Methodology</a></li>
+    </ul>
+    <p style="font-size:13px;color:#64748b;margin-top:16px;">
+      Source repository &amp; raw JSON dataset: <a href="https://github.com/Alex202303/saas-pricing-seat-tax-dataset">github.com/Alex202303/saas-pricing-seat-tax-dataset</a>
+    </p>
+  </section>
+</body>
+</html>
