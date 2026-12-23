@@ -29,6 +29,8 @@ If you want visual sliders, CSV/PNG exports, and live tier recommendations in yo
 - **[RACI Matrix Generator & Governance Rule Validator](https://jovicode.com/tools/raci-chart-generator/)** — Real-time check for split accountability (`>1 Accountable` per deliverable).
 - **[Cron Expression Generator & Timezone Next-Run Simulator](https://jovicode.com/tools/cron-expression-generator/)** — Validate 5-field schedules across UTC and US timezones.
 
+👉 **Browse all free tools: [jovicode.com/tools](https://jovicode.com/tools/)**
+
 ---
 
 ## Quick Start (Python CLI)
