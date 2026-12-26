@@ -16,6 +16,9 @@ Maintained by the **[Jovicode Work & Automation Lab](https://jovicode.com/)**.
      - **Zapier**: `20,000 Action Tasks` (~$189/mo annual)
      - **Make**: `22,500 Operations` (~$29/mo annual)
      - **n8n Cloud**: `2,500 Executions` (~$20/mo annual — or ~$8/mo self-hosted on a Linux VPS)
+   - Full walkthrough of the per-step Task rule: [Zapier pricing explained — why multi-step Zaps multiply your bill](https://jovicode.com/pricing/zapier-pricing/).
+3. **Agency Seat Math (client guests, time tracking tiers)**
+   - Agencies pay twice: seat buckets on internal staff, plus tier jumps for native time tracking and client guest access. Applied to real agency team sizes: [Best project management software for creative agencies](https://jovicode.com/best/best-project-management-software-for-creative-agencies/).
 
 ---
 
@@ -28,6 +31,7 @@ If you want visual sliders, CSV/PNG exports, and live tier recommendations in yo
 - **[Free Online Gantt Chart Maker (Instant PNG / SVG / CSV)](https://jovicode.com/tools/gantt-chart-maker/)** — Zero-account roadmap builder for client decks.
 - **[RACI Matrix Generator & Governance Rule Validator](https://jovicode.com/tools/raci-chart-generator/)** — Real-time check for split accountability (`>1 Accountable` per deliverable).
 - **[Cron Expression Generator & Timezone Next-Run Simulator](https://jovicode.com/tools/cron-expression-generator/)** — Validate 5-field schedules across UTC and US timezones.
+- **[Agency Utilization & Profitability Calculator](https://jovicode.com/tools/agency-utilization-calculator/)** — Break-even billable utilization, true cost per billable hour, and the rate needed for a 20–30% margin.
 
 👉 **Browse all free tools: [jovicode.com/tools](https://jovicode.com/tools/)**
 
