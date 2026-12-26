@@ -49,10 +49,11 @@ Sample output:
 
 ```text
 === PM Software True Monthly Bill (11 Active Users) ===
-  ClickUp Unlimited (Annual)         | $  77.00/mo ($  924.00/yr) | 11 exact seats x $7
+  ClickUp Core (Annual)              | $  99.00/mo ($ 1188.00/yr) | 11 exact seats x $9
+  ClickUp Business (Annual)          | $ 187.00/mo ($ 2244.00/yr) | 11 exact seats x $17 (incl. ClickUp Brain)
   monday.com Standard (Annual)       | $ 180.00/mo ($ 2160.00/yr) | Billed for 15-seat bucket x $12
   Asana Starter (Annual)             | $ 164.85/mo ($ 1978.20/yr) | Billed for 15-seat increment x $10.99
-  Basecamp Pro Unlimited (Annual)    | $ 299.00/mo ($ 3588.00/yr) | Flat $299/mo unlimited users
+  Basecamp Flat Package (Annual)     | $  99.00/mo ($ 1188.00/yr) | Pro Plus $99 flat
 
 === Workflow Automation Monthly Bill (2,500 runs x 8 steps) ===
   Zapier Professional (Annual)       | $ 189.00/mo ($ 2268.00/yr) | 20,000 action tasks/mo

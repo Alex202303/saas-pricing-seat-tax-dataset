@@ -16,33 +16,40 @@
       "category": "pm",
       "official_pricing_url": "https://clickup.com/pricing",
       "billing_model": "Exact per-user per-month (no 5-seat bucket minimums)",
-      "free_plan": "Free Forever: unlimited tasks & members, 60MB storage, collaborative docs, Kanban, limited Gantt/timeline uses",
+      "free_plan": "Free Forever: unlimited tasks & free members, 60MB storage, collaborative docs, Kanban, time tracking trial",
       "tiers": [
         {
-          "name": "Unlimited",
-          "annual_usd": 7,
-          "monthly_usd": 10,
+          "name": "Core",
+          "annual_usd": 9,
+          "monthly_usd": 12,
           "unit": "per user/mo",
-          "highlights": "Unlimited storage, Gantt charts, native time tracking, guest permissions, integrations"
+          "highlights": "Unlimited storage, spaces & custom fields, Unlimited Gantt charts, native time tracking, guest permissions, ClickUp Brain trial"
         },
         {
           "name": "Business",
-          "annual_usd": 12,
-          "monthly_usd": 19,
+          "annual_usd": 17,
+          "monthly_usd": 25,
           "unit": "per user/mo",
-          "highlights": "Google SSO, workload management, custom exporting, advanced time tracking & timesheets"
+          "highlights": "Includes ClickUp Brain AI, Timesheets, Unlimited Timeline & Workload views, Google SSO, 10,000 automations/mo"
+        },
+        {
+          "name": "Business Plus",
+          "annual_usd": 28,
+          "monthly_usd": 39,
+          "unit": "per user/mo",
+          "highlights": "Expanded ClickUp Brain, custom permissions (ACL), conditional logic forms, advanced capacity planning"
         },
         {
           "name": "Enterprise",
           "annual_usd": null,
           "monthly_usd": null,
           "unit": "custom",
-          "highlights": "HIPAA, white labeling, custom roles, enterprise API"
+          "highlights": "HIPAA, white labeling, custom roles, enterprise API & data residency"
         }
       ],
       "gotchas": [
         "UI density and feature sprawl create a 2-3 week onboarding curve for non-technical teams",
-        "ClickUp Brain (AI add-on) is billed separately per workspace member (~$7/user/mo)"
+        "Legacy Unlimited ($7) tier was replaced by Core ($9/user annual, $12 monthly); Timesheets, Workload & full ClickUp Brain require Business ($17/user annual)"
       ]
     },
     "monday": {
@@ -85,7 +92,7 @@
       "category": "pm",
       "official_pricing_url": "https://asana.com/pricing",
       "billing_model": "2-seat minimum; exact 2-5 seats, then 5-seat buckets (10, 15, 20, 25, 30) and 10-seat buckets",
-      "free_plan": "Personal Free: up to 10 teammates, list/board/calendar views; NO Timeline/Gantt or custom fields",
+      "free_plan": "Personal Free: capped at up to 2 users max, list/board/calendar views; NO Timeline/Gantt or custom fields",
       "tiers": [
         {
           "name": "Starter",
@@ -139,25 +146,26 @@
       "name": "Teamwork.com",
       "category": "pm",
       "official_pricing_url": "https://www.teamwork.com/pricing/",
-      "billing_model": "Per user/month (free client users)",
-      "free_plan": "Free up to 5 users & 2 active client projects",
+      "billing_model": "Per user/month (unlimited free client users)",
+      "free_plan": "Free up to 5 users & 5 projects",
       "tiers": [
         {
-          "name": "Deliver",
-          "annual_usd": 10.99,
+          "name": "Basics",
+          "annual_usd": 9.99,
           "monthly_usd": 13.99,
           "unit": "per user/mo (min 3)",
-          "highlights": "Native time tracking, client invoicing & billable rates, Gantt charts, free client seats"
+          "highlights": "Native billable time tracking, Gantt charts, free client seats, 1,000 TeamworkAI credits/mo"
         },
         {
-          "name": "Grow",
-          "annual_usd": 19.99,
-          "monthly_usd": 25.99,
+          "name": "Accelerate",
+          "annual_usd": 24.99,
+          "monthly_usd": 29.99,
           "unit": "per user/mo (min 5)",
-          "highlights": "Project profitability budgets, workload resource scheduling, retainer management"
+          "highlights": "Project profitability budgets, workload capacity scheduling, retainers & invoicing, 2,500 TeamworkAI credits/mo"
         }
       ],
       "gotchas": [
+        "3-user minimum on Basics ($9.99) and 5-user minimum on Accelerate ($24.99)",
         "Overbuilt for internal product startups that never bill external client hours"
       ]
     },
@@ -203,15 +211,15 @@
         },
         {
           "name": "Business",
-          "annual_usd": 15,
-          "monthly_usd": 18,
+          "annual_usd": 20,
+          "monthly_usd": 24,
           "unit": "per seat/mo",
-          "highlights": "SAML SSO, private teamspaces, 250 guests, granular DB permissions"
+          "highlights": "Includes Notion AI & Enterprise Search, SAML SSO, private teamspaces, 250 guests, granular DB permissions"
         }
       ],
       "gotchas": [
         "No native Gantt critical-path auto-shifting or native stopwatch time tracker",
-        "Notion AI is a separate per-member add-on (~$8-$10/user/mo) on standard workspaces"
+        "Full Notion AI is now bundled into Business ($20/seat annual) rather than full-access on Free/Plus"
       ]
     },
     "trello": {
@@ -249,17 +257,17 @@
       "tiers": [
         {
           "name": "Basic",
-          "annual_usd": 8,
-          "monthly_usd": 10,
+          "annual_usd": 10,
+          "monthly_usd": 12,
           "unit": "per user/mo",
-          "highlights": "5 teams, unlimited issues, GitHub/GitLab PR automation, Cycles & Triage"
+          "highlights": "5 teams, unlimited issues & file uploads, GitHub/GitLab PR automation, Cycles & Triage"
         },
         {
           "name": "Business",
-          "annual_usd": 14,
-          "monthly_usd": 16,
+          "annual_usd": 16,
+          "monthly_usd": 20,
           "unit": "per user/mo",
-          "highlights": "Unlimited teams, private teams, Linear Asks, SLAs, Roadmaps & Initiatives"
+          "highlights": "Unlimited teams, private teams, Linear Asks, SLAs, Insights, Roadmaps & Initiatives"
         }
       ],
       "gotchas": [
@@ -270,27 +278,41 @@
       "name": "Basecamp",
       "category": "pm",
       "official_pricing_url": "https://basecamp.com/pricing",
-      "billing_model": "Choice of per-user ($15/user) OR flat-rate unlimited users ($299/mo annual)",
-      "free_plan": "30-day free trial (no permanent multi-project free tier)",
+      "billing_model": "Flat-rate team packages ($29 to $99/mo flat) or $199/mo flat unlimited users (annual)",
+      "free_plan": "Basecamp Personal Free: 1 project, up to 3 people free forever (30-day free trial on Business packages)",
       "tiers": [
         {
-          "name": "Basecamp Per-User",
-          "annual_usd": 15,
-          "monthly_usd": 15,
-          "unit": "per user/mo",
-          "highlights": "Message boards, to-dos, Campfire chat, Hill Charts, 500GB storage; guests free"
+          "name": "Freelancer",
+          "annual_usd": 29,
+          "monthly_usd": 29,
+          "unit": "flat/mo (up to 5 users, 3 projects)",
+          "highlights": "10GB storage, message boards, to-dos, Campfire chat; excludes templates & time tracking"
         },
         {
-          "name": "Basecamp Pro Unlimited",
-          "annual_usd": 299,
-          "monthly_usd": 349,
-          "unit": "flat/mo unlimited users",
-          "highlights": "Unlimited employees & contractors, 5TB storage, Timesheet add-on included, 1:1 onboarding"
+          "name": "Pro",
+          "annual_usd": 79,
+          "monthly_usd": 79,
+          "unit": "flat/mo (up to 10 users, 8 projects)",
+          "highlights": "25GB storage, project templates, multiple tools per project"
+        },
+        {
+          "name": "Pro Plus",
+          "annual_usd": 99,
+          "monthly_usd": 99,
+          "unit": "flat/mo (up to 15 users, 12 projects)",
+          "highlights": "100GB storage, native time tracking included"
+        },
+        {
+          "name": "Pro Unlimited",
+          "annual_usd": 199,
+          "monthly_usd": 249,
+          "unit": "flat/mo unlimited users & projects",
+          "highlights": "Unlimited employees & contractors, unlimited projects, 1TB storage, time tracking & 1:1 onboarding"
         }
       ],
       "gotchas": [
         "Opinionated rejection of Gantt charts, story points, and custom field databases—uses Hill Charts instead",
-        "Economically unbeatable above ~25 seats ($299 flat vs $300-$625/mo on Asana/monday)"
+        "Economically unbeatable above ~15-20 seats ($99-$199 flat vs $250-$600+/mo on Asana/monday)"
       ]
     },
     "make": {
@@ -415,22 +437,29 @@
       "free_plan": "14-day free trial (no free forever tier)",
       "tiers": [
         {
-          "name": "Essential / Lite",
+          "name": "Lite",
           "annual_usd": 14,
           "monthly_usd": 24,
           "unit": "per seat/mo",
-          "highlights": "Lead, deal & pipeline management, 3,000 open deals"
+          "highlights": "Lead, calendar & visual pipeline management, AI report creation"
         },
         {
-          "name": "Advanced / Growth",
-          "annual_usd": 34,
+          "name": "Growth",
+          "annual_usd": 39,
           "monthly_usd": 49,
           "unit": "per seat/mo",
-          "highlights": "Full two-way email sync, workflow automations, group emailing"
+          "highlights": "Full two-way email sync, workflow automations, nurturing sequences & forecast reports"
+        },
+        {
+          "name": "Premium",
+          "annual_usd": 59,
+          "monthly_usd": 79,
+          "unit": "per seat/mo",
+          "highlights": "Lead generation & routing, custom scoring, company enrichment, contracts & e-signatures"
         }
       ],
       "gotchas": [
-        "LeadBooster, Web Visitors, and Campaigns are separate paid add-ons"
+        "Lite ($14) omits two-way email sync and workflow automations, making Growth ($39/seat annual) the real starting tier for active outbound reps"
       ]
     },
     "hubspot": {
